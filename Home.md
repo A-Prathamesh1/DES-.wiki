@@ -1,5 +1,8 @@
 Welcome to the DES - wiki!
 Hey this is first wiki page.
 <h1>This is HTML heading</h1>
-<marquee>Hey</marquee>
+Hey
 `This is code`
+`public static void main(String[] args){
+     String abc = "aple";
+}`
